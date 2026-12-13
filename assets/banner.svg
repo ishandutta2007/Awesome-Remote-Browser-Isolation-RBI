@@ -1,0 +1,143 @@
+<svg width="1200" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for border/shimmer -->
+    <linearGradient id="shimmerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <animate attributeName="x1" values="-1;1" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0;2" dur="3s" repeatCount="indefinite" />
+    </linearGradient>
+    
+    <!-- Pulsing glow -->
+    <radialGradient id="pulseGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+      <animate attributeName="r" values="30%;60%;30%" dur="4s" repeatCount="indefinite" />
+    </radialGradient>
+    
+    <!-- Floating particles animation -->
+    <style>
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.6; }
+        100% { transform: translateY(-320px) scale(0.5); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 0.8; }
+      }
+      @keyframes slideShimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(200%); }
+      }
+      .particle {
+        animation: floatUp 8s linear infinite;
+      }
+      .pulse-ring {
+        animation: pulse 3s ease-in-out infinite;
+      }
+      .shimmer-line {
+        animation: slideShimmer 2.5s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58a6ff" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)" />
+  </g>
+  
+  <!-- Animated floating particles -->
+  <g id="particles">
+    <circle class="particle" cx="100" cy="300" r="3" fill="#58a6ff" style="animation-delay: 0s;" />
+    <circle class="particle" cx="250" cy="300" r="2" fill="#a371f7" style="animation-delay: 1s;" />
+    <circle class="particle" cx="400" cy="300" r="4" fill="#3fb950" style="animation-delay: 2s;" />
+    <circle class="particle" cx="550" cy="300" r="2" fill="#58a6ff" style="animation-delay: 3s;" />
+    <circle class="particle" cx="700" cy="300" r="3" fill="#a371f7" style="animation-delay: 4s;" />
+    <circle class="particle" cx="850" cy="300" r="2" fill="#3fb950" style="animation-delay: 5s;" />
+    <circle class="particle" cx="1000" cy="300" r="3" fill="#58a6ff" style="animation-delay: 6s;" />
+    <circle class="particle" cx="1150" cy="300" r="2" fill="#a371f7" style="animation-delay: 7s;" />
+  </g>
+  
+  <!-- Pulsing rings in background -->
+  <circle class="pulse-ring" cx="200" cy="150" r="80" fill="url(#pulseGlow)" />
+  <circle class="pulse-ring" cx="1000" cy="150" r="100" fill="url(#pulseGlow)" style="animation-delay: 2s;" />
+  
+  <!-- Shimmer lines -->
+  <g class="shimmer-line" opacity="0.15">
+    <line x1="0" y1="50" x2="1200" y2="50" stroke="#58a6ff" stroke-width="1" />
+    <line x1="0" y1="150" x2="1200" y2="150" stroke="#a371f7" stroke-width="1" style="animation-delay: 1s;" />
+    <line x1="0" y1="250" x2="1200" y2="250" stroke="#3fb950" stroke-width="1" style="animation-delay: 2s;" />
+  </g>
+  
+  <!-- Decorative circuit-like elements -->
+  <g stroke="#58a6ff" stroke-width="1" fill="none" opacity="0.2">
+    <path d="M 50 80 L 150 80 L 150 120" />
+    <circle cx="50" cy="80" r="4" />
+    <circle cx="150" cy="120" r="4" />
+    <path d="M 1050 180 L 1150 180 L 1150 220" />
+    <circle cx="1050" cy="180" r="4" />
+    <circle cx="1150" cy="220" r="4" />
+  </g>
+  
+  <!-- Main title - FOREGROUND -->
+  <g>
+    <!-- Title glow/shadow -->
+    <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="48" font-weight="800" fill="#58a6ff" filter="url(#glow)" opacity="0.3">🛡️ Awesome Remote Browser Isolation</text>
+    
+    <!-- Main title -->
+    <text x="600" y="130" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="48" font-weight="800" fill="#f0f6fc">
+      🛡️ Awesome Remote Browser Isolation
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="180" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="400" fill="#8b949e">
+      Curated SaaS Platforms • Open-Source Engines • Zero Trust Web Access
+    </text>
+    
+    <!-- Tagline -->
+    <text x="600" y="215" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500" fill="#58a6ff">
+      ☁️ Cloud-Delivered  •  🏢 Enterprise Browsers  •  🐳 Self-Hosted RBI  •  🤖 AI Agent Sandboxes
+    </text>
+    
+    <!-- Stats badges -->
+    <g transform="translate(600, 250)">
+      <rect x="-200" y="-8" width="120" height="24" rx="12" fill="#21262d" stroke="#30363d" />
+      <text x="-140" y="6" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#58a6ff">10+ Platforms</text>
+      
+      <rect x="-60" y="-8" width="120" height="24" rx="12" fill="#21262d" stroke="#30363d" />
+      <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#a371f7">5+ OSS Projects</text>
+      
+      <rect x="80" y="-8" width="140" height="24" rx="12" fill="#21262d" stroke="#30363d" />
+      <text x="150" y="6" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#3fb950">Zero Trust Ready</text>
+    </g>
+  </g>
+  
+  <!-- Decorative corner accents -->
+  <g stroke="#58a6ff" stroke-width="2" fill="none" opacity="0.4">
+    <!-- Top-left -->
+    <path d="M 30 30 L 80 30 M 30 30 L 30 80" />
+    <!-- Top-right -->
+    <path d="M 1170 30 L 1120 30 M 1170 30 L 1170 80" />
+    <!-- Bottom-left -->
+    <path d="M 30 270 L 80 270 M 30 270 L 30 220" />
+    <!-- Bottom-right -->
+    <path d="M 1170 270 L 1120 270 M 1170 270 L 1170 220" />
+  </g>
+  
+  <!-- Animated border shimmer -->
+  <rect x="2" y="2" width="1196" height="296" fill="none" stroke="url(#shimmerGradient)" stroke-width="1" rx="4" />
+</svg>
