@@ -42,7 +42,7 @@ The **Remote Browser Isolation (RBI)** market is estimated at **$1.2–1.8B ARR 
 
 ## 🐳 Open-Source GitHub Projects
 
-| Stars | Project | License | Description | Stars Badge |
+| GitHub_Stars | Project | License | Description | Stars_Badge |
 |-------|---------|---------|-------------|-------------|
 | ~3,900 | **[BrowserBox](https://github.com/BrowserBox/BrowserBox)** | AGPL-3.0 | Self-hosted RBI: Chromium on your server, streams to any browser. Most mature OSS RBI. Actively maintained with distro packages (Umbrel, Unraid) and GitHub Actions. **Not turnkey**—you manage scaling & hardening. | [![BrowserBox Stars](https://img.shields.io/github/stars/BrowserBox/BrowserBox?style=social&color=white)](https://github.com/BrowserBox/BrowserBox/stargazers) |
 | ~1,200 | **[QuantumSurf](https://github.com/giriaryan694-a11y/QuantumSurf)** | MIT | Python RBI: headed Chromium on Xvfb → VNC → noVNC stream. Full native Chromium GUI (address bar, tabs, DevTools). Auth + rate limiting + CSRF + auto-install (amd64/arm64). **Linux only**; lighter than BrowserBox. | [![QuantumSurf Stars](https://img.shields.io/github/stars/giriaryan694-a11y/QuantumSurf?style=social&color=white)](https://github.com/giriaryan694-a11y/QuantumSurf/stargazers) |
@@ -58,7 +58,7 @@ The **Remote Browser Isolation (RBI)** market is estimated at **$1.2–1.8B ARR 
 
 1. **Fork** the repo
 2. **Edit** `README.md` — follow the existing table format
-3. **Include**: name, link, 1–2 sentence description, category (SaaS/OSS), pricing, free tier, company size (SaaS), stars (OSS)
+3. **Include**: name, link, 1–2 sentence description, category (SaaS/OSS), pricing, free tier, company size (SaaS), GitHub_Stars (OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
